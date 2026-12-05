@@ -1,1 +1,2 @@
-# baikezhuanlan2
+# baikezhuanlan
+品牌专栏模板页
